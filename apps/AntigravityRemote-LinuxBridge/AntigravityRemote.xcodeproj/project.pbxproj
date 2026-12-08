@@ -1,0 +1,403 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D177CFC3099C94EE8FDACFDE /* AntigravityRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAD5E918B0A913D44FEB412E /* AntigravityRemoteApp.swift */; };
+		7FEA67B4CA1B00E294577490 /* RemoteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33EABAC3C9D3169E8CD82214 /* RemoteModels.swift */; };
+		1A4046A81C4D1210E22689F4 /* AntigravityAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5921EBA1DA682C32387FAD1 /* AntigravityAPIClient.swift */; };
+		FDF07B5F3A03E53A238219DE /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C1ECD95A357B71DF669F4BD /* AppStore.swift */; };
+		BEFD9F3FC04ECCCD59109092 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B630F9520EF353418601C7 /* KeychainStore.swift */; };
+		50480D9269C6A4791B3035F2 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5FFA0F2E23CC2AB6C94F7A /* NetworkMonitor.swift */; };
+		9507C809ED987DD301759A2C /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B0044ABAB7BD5F6312A9D8F /* DesignSystem.swift */; };
+		55797121B11D77A8D1ECF130 /* AntigravityLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D585A657FA099C0853AD242 /* AntigravityLogoView.swift */; };
+		311FE21E9FD45956FA561A4C /* FloatingComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D546B6CE933005866C5045EC /* FloatingComposerView.swift */; };
+		1C4845441A47DECB2ADD0FF9 /* FloatingTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02CB7D7D28FC81AEB505184C /* FloatingTabBar.swift */; };
+		904D57AFB4D86801F02585D2 /* TopHeaderBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8504621CF8ACC7CE89CF0D13 /* TopHeaderBar.swift */; };
+		E71B2919E605F333DD50340F /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CF8B26E80E2C530D7279DDE /* RootTabView.swift */; };
+		A965877A83025B05CC75B9FD /* SessionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3BAF4BDBA9C2CB935622904 /* SessionDetailView.swift */; };
+		136131343CAD14B4A996E640 /* SessionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 815488B4FD25731717C81372 /* SessionsListView.swift */; };
+		9C5F9C6DEF28C94E37506A36 /* AddServerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEF82651F8AE24691355D53C /* AddServerSheet.swift */; };
+		5514F15FB0D18650634173F6 /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0008B7F2553199EBBFF743FC /* QRScannerView.swift */; };
+		BBEB0E6D7E9A464CD9ED19A0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B3232A3A7447558F331323A /* SettingsView.swift */; };
+		819E4CA148171A20F78F2117 /* ModelsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4FFAD070216B33B479660 /* ModelsTabView.swift */; };
+		4B0D24109B0495218B8B078A /* OverviewTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC82413A16FB178897B9E34 /* OverviewTabView.swift */; };
+		787B7A3CFC416E83E84635C9 /* QuotaTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2B717372394F98CA76576C /* QuotaTabView.swift */; };
+		6642F6E8BC3A63664FDE4B74 /* WorkbenchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1727C663A2B699FB231775C5 /* WorkbenchView.swift */; };
+		BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		071F9496F8A46242F5DC3C7F /* AntigravityRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AntigravityRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAD5E918B0A913D44FEB412E /* AntigravityRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AntigravityRemoteApp.swift"; sourceTree = "<group>"; };
+		33EABAC3C9D3169E8CD82214 /* RemoteModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RemoteModels.swift"; sourceTree = "<group>"; };
+		C5921EBA1DA682C32387FAD1 /* AntigravityAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AntigravityAPIClient.swift"; sourceTree = "<group>"; };
+		8C1ECD95A357B71DF669F4BD /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppStore.swift"; sourceTree = "<group>"; };
+		D0B630F9520EF353418601C7 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainStore.swift"; sourceTree = "<group>"; };
+		3B5FFA0F2E23CC2AB6C94F7A /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NetworkMonitor.swift"; sourceTree = "<group>"; };
+		4B0044ABAB7BD5F6312A9D8F /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesignSystem.swift"; sourceTree = "<group>"; };
+		2D585A657FA099C0853AD242 /* AntigravityLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AntigravityLogoView.swift"; sourceTree = "<group>"; };
+		D546B6CE933005866C5045EC /* FloatingComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloatingComposerView.swift"; sourceTree = "<group>"; };
+		02CB7D7D28FC81AEB505184C /* FloatingTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloatingTabBar.swift"; sourceTree = "<group>"; };
+		8504621CF8ACC7CE89CF0D13 /* TopHeaderBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TopHeaderBar.swift"; sourceTree = "<group>"; };
+		9CF8B26E80E2C530D7279DDE /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootTabView.swift"; sourceTree = "<group>"; };
+		A3BAF4BDBA9C2CB935622904 /* SessionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SessionDetailView.swift"; sourceTree = "<group>"; };
+		815488B4FD25731717C81372 /* SessionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SessionsListView.swift"; sourceTree = "<group>"; };
+		BEF82651F8AE24691355D53C /* AddServerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AddServerSheet.swift"; sourceTree = "<group>"; };
+		0008B7F2553199EBBFF743FC /* QRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QRScannerView.swift"; sourceTree = "<group>"; };
+		5B3232A3A7447558F331323A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		57D4FFAD070216B33B479660 /* ModelsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ModelsTabView.swift"; sourceTree = "<group>"; };
+		9AC82413A16FB178897B9E34 /* OverviewTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OverviewTabView.swift"; sourceTree = "<group>"; };
+		3B2B717372394F98CA76576C /* QuotaTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuotaTabView.swift"; sourceTree = "<group>"; };
+		1727C663A2B699FB231775C5 /* WorkbenchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkbenchView.swift"; sourceTree = "<group>"; };
+		D0F98F4159EFDA9A0679BAF3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA8003021206097066E984FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				EFB28618A146CA7692498822 /* AntigravityRemote */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				071F9496F8A46242F5DC3C7F /* AntigravityRemote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EFB28618A146CA7692498822 /* AntigravityRemote */ = {
+			isa = PBXGroup;
+			children = (
+				FA018D567F7CB28C09CD12C6 /* App */,
+				BB339850B095F02A9DDA56C6 /* Models */,
+				E6BBE5F8E068E42BA4A7F08D /* Services */,
+				51061E99656EA716E83CDA57 /* Theme */,
+				70752BF1691A4F3F246B524C /* Views */,
+				CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */,
+			);
+			path = "AntigravityRemote";
+			sourceTree = "<group>";
+		};
+		FA018D567F7CB28C09CD12C6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BAD5E918B0A913D44FEB412E /* AntigravityRemoteApp.swift */,
+				D0F98F4159EFDA9A0679BAF3 /* Info.plist */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		BB339850B095F02A9DDA56C6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				33EABAC3C9D3169E8CD82214 /* RemoteModels.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		E6BBE5F8E068E42BA4A7F08D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C5921EBA1DA682C32387FAD1 /* AntigravityAPIClient.swift */,
+				8C1ECD95A357B71DF669F4BD /* AppStore.swift */,
+				D0B630F9520EF353418601C7 /* KeychainStore.swift */,
+				3B5FFA0F2E23CC2AB6C94F7A /* NetworkMonitor.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		51061E99656EA716E83CDA57 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				4B0044ABAB7BD5F6312A9D8F /* DesignSystem.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		70752BF1691A4F3F246B524C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C4778C661820EAA49A33C4D9 /* Components */,
+				9CF8B26E80E2C530D7279DDE /* RootTabView.swift */,
+				5D02827ACA15119B63BE0597 /* Sessions */,
+				B3F02C6300035CAEFF745B0C /* Settings */,
+				9C7C6D44CD569624624C2015 /* Workbench */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		C4778C661820EAA49A33C4D9 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2D585A657FA099C0853AD242 /* AntigravityLogoView.swift */,
+				D546B6CE933005866C5045EC /* FloatingComposerView.swift */,
+				02CB7D7D28FC81AEB505184C /* FloatingTabBar.swift */,
+				8504621CF8ACC7CE89CF0D13 /* TopHeaderBar.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		5D02827ACA15119B63BE0597 /* Sessions */ = {
+			isa = PBXGroup;
+			children = (
+				A3BAF4BDBA9C2CB935622904 /* SessionDetailView.swift */,
+				815488B4FD25731717C81372 /* SessionsListView.swift */,
+			);
+			path = "Sessions";
+			sourceTree = "<group>";
+		};
+		B3F02C6300035CAEFF745B0C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BEF82651F8AE24691355D53C /* AddServerSheet.swift */,
+				0008B7F2553199EBBFF743FC /* QRScannerView.swift */,
+				5B3232A3A7447558F331323A /* SettingsView.swift */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		9C7C6D44CD569624624C2015 /* Workbench */ = {
+			isa = PBXGroup;
+			children = (
+				57D4FFAD070216B33B479660 /* ModelsTabView.swift */,
+				9AC82413A16FB178897B9E34 /* OverviewTabView.swift */,
+				3B2B717372394F98CA76576C /* QuotaTabView.swift */,
+				1727C663A2B699FB231775C5 /* WorkbenchView.swift */,
+			);
+			path = "Workbench";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B148CAB58781D9655ECC907D /* AntigravityRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7ADE71700E9404B10E13B577 /* Build configuration list for PBXNativeTarget "AntigravityRemote" */;
+			buildPhases = (
+				28BE49E1E42D704C38EEA420 /* Sources */,
+				CA8003021206097066E984FF /* Frameworks */,
+				E26E44B743A848DED8844ED9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AntigravityRemote;
+			productName = AntigravityRemote;
+			productReference = 071F9496F8A46242F5DC3C7F /* AntigravityRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		67E0136CB551E30353F33FDC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B148CAB58781D9655ECC907D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 12D04D787E90C9B967248BFD /* Build configuration list for PBXProject "AntigravityRemote" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B148CAB58781D9655ECC907D /* AntigravityRemote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E26E44B743A848DED8844ED9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		28BE49E1E42D704C38EEA420 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D177CFC3099C94EE8FDACFDE /* AntigravityRemoteApp.swift in Sources */,
+				7FEA67B4CA1B00E294577490 /* RemoteModels.swift in Sources */,
+				1A4046A81C4D1210E22689F4 /* AntigravityAPIClient.swift in Sources */,
+				FDF07B5F3A03E53A238219DE /* AppStore.swift in Sources */,
+				BEFD9F3FC04ECCCD59109092 /* KeychainStore.swift in Sources */,
+				50480D9269C6A4791B3035F2 /* NetworkMonitor.swift in Sources */,
+				9507C809ED987DD301759A2C /* DesignSystem.swift in Sources */,
+				55797121B11D77A8D1ECF130 /* AntigravityLogoView.swift in Sources */,
+				311FE21E9FD45956FA561A4C /* FloatingComposerView.swift in Sources */,
+				1C4845441A47DECB2ADD0FF9 /* FloatingTabBar.swift in Sources */,
+				904D57AFB4D86801F02585D2 /* TopHeaderBar.swift in Sources */,
+				E71B2919E605F333DD50340F /* RootTabView.swift in Sources */,
+				A965877A83025B05CC75B9FD /* SessionDetailView.swift in Sources */,
+				136131343CAD14B4A996E640 /* SessionsListView.swift in Sources */,
+				9C5F9C6DEF28C94E37506A36 /* AddServerSheet.swift in Sources */,
+				5514F15FB0D18650634173F6 /* QRScannerView.swift in Sources */,
+				BBEB0E6D7E9A464CD9ED19A0 /* SettingsView.swift in Sources */,
+				819E4CA148171A20F78F2117 /* ModelsTabView.swift in Sources */,
+				4B0D24109B0495218B8B078A /* OverviewTabView.swift in Sources */,
+				787B7A3CFC416E83E84635C9 /* QuotaTabView.swift in Sources */,
+				6642F6E8BC3A63664FDE4B74 /* WorkbenchView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		877A6BA951A2EA0025A2ABE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		959134B361DD7E21ADEA3164 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1E0DDAF384B911BF23BC77ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AntigravityRemote/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antigravity.remote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1EFC270D4D6011185E1BD4D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AntigravityRemote/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antigravity.remote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12D04D787E90C9B967248BFD /* Build configuration list for PBXProject "AntigravityRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				877A6BA951A2EA0025A2ABE8 /* Debug */,
+				959134B361DD7E21ADEA3164 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7ADE71700E9404B10E13B577 /* Build configuration list for PBXNativeTarget "AntigravityRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E0DDAF384B911BF23BC77ED /* Debug */,
+				A1EFC270D4D6011185E1BD4D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 67E0136CB551E30353F33FDC /* Project object */;
+}
